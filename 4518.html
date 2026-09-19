@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Kawthe Village</title>
+
+    <!-- Mobile Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+        
+        header {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        nav {
+            background: #333;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        nav a {
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+        }
+        
+        section {
+            padding: 15px;
+        }
+        
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        /* Mobile Design */
+        
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 20px;
+            }
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                border-top: 1px solid #555;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Kawthe</h1>
+        <p>एक सुंदर आणि शांत गाव</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Places</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>About Kawthe</h2>
+        <p>Kawthe हे एक सुंदर गाव आहे जे शांत वातावरण आणि चांगल्या लोकांसाठी ओळखले जाते.</p>
+    </section>
+
+    <section>
+        <h2>Famous Places</h2>
+        <ul>
+            <li>मंदिर</li>
+            <li>नदी</li>
+            <li>शाळा</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Email: example@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Kawthe Village</p>
+    </footer>
+
+</body>
+
+</html>
